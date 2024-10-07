@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 logs/
@@ -22,7 +21,6 @@ out/
 .temp/
 
 # IDE-specific files
-.vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
@@ -59,3 +57,4 @@ static/
 
 # Ignore the output of `npm pack`
 *.tgz
+config.bat
